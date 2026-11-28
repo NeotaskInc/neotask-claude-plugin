@@ -1,0 +1,15 @@
+{
+  "name": "neotask",
+  "owner": {
+    "name": "Neotask",
+    "url": "https://neotask.ai"
+  },
+  "description": "Neotask's official Claude Code plugin: the Neotask connector and four skills for your Neotask workspace.",
+  "plugins": [
+    {
+      "name": "neotask",
+      "source": "./",
+      "description": "Run your Neotask workspace from Claude: check companies and runs, start company tasks, review approvals and keep watch on what needs you."
+    }
+  ]
+}
