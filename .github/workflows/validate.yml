@@ -1,0 +1,32 @@
+name: Validate
+
+# The plugin's manifests and skills, checked by Claude Code's own validator. The repository is public: a pull request
+# from a fork never runs on Neotask's runners, so it is reviewed and brought onto a branch here first.
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate plugin
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: blacksmith-2vcpu-ubuntu-2404
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+      - name: claude plugin validate --strict
+        run: npx --yes @anthropic-ai/claude-code@2.1.332 plugin validate --strict .
