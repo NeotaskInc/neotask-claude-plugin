@@ -1,7 +1,7 @@
 name: Validate
 
-# The plugin's manifests and skills, checked by Claude Code's own validator. The repository is public: a pull request
-# from a fork never runs on Neotask's runners, so it is reviewed and brought onto a branch here first.
+# The plugin's manifests and skills, checked by Claude Code's own validator. The repository is public, so it runs on
+# GitHub-hosted runners; a pull request from a fork is reviewed and brought onto a branch here first.
 on:
   pull_request:
     branches: [main]
@@ -19,7 +19,7 @@ jobs:
   validate:
     name: Validate plugin
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
