@@ -3,7 +3,7 @@ description: Give one of the person's Neotask agents a task and start it. Use wh
 argument-hint: "[what the agent should do]"
 ---
 
-Give a Neotask agent the work the person asked for: $ARGUMENTS
+Give a Neotask agent the work the person asked for, in the words they gave with the command or in the conversation.
 
 1. If the request does not say what to do, ask for it in one question before calling anything.
 2. Find where the work belongs:

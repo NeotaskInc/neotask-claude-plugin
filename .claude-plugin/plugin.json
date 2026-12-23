@@ -1,7 +1,7 @@
 {
   "name": "neotask",
   "displayName": "Neotask",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your Neotask workspace from Claude: check companies and runs, start company tasks, review approvals and keep watch on what needs you.",
   "author": {
     "name": "Neotask",
@@ -10,7 +10,7 @@
   "homepage": "https://neotask.ai/docs/mcp.md",
   "license": "MIT",
   "keywords": ["neotask", "agents", "tasks", "approvals", "automation"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://neotask.ai/docs/mcp.md",
   "supportUrl": "https://neotask.ai/support",
   "privacyPolicyUrl": "https://neotask.ai/privacy-policy",

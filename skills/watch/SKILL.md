@@ -3,7 +3,7 @@ description: Check what changed in the person's Neotask workspace and what needs
 argument-hint: "[company]"
 ---
 
-Give the person a short picture of their Neotask workspace now. $ARGUMENTS
+Give the person a short picture of their Neotask workspace now, for the company they named if they named one.
 
 1. Call `neotask_oversight_list` for what needs attention across their companies.
 2. Call `neotask_approvals_list` for approvals waiting on them.
