@@ -3,7 +3,7 @@ description: Show the Neotask approvals waiting on the person and help them deci
 argument-hint: "[approval id]"
 ---
 
-Show what is waiting for the person's approval in Neotask. $ARGUMENTS
+Show what is waiting for the person's approval in Neotask. When the person named one approval, start with that one.
 
 1. Call `neotask_approvals_list`, or `neotask_approvals_get` when the person named one approval.
 2. List the ones still waiting, newest first: what the agent wants to do, which agent and company asked, and when it expires. Say plainly when nothing is waiting.

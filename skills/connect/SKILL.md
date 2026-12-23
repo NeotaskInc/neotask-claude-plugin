@@ -8,7 +8,7 @@ Connect this session to Neotask and report what the connection can do.
 2. If the Neotask tools are missing or answer that sign-in is needed, tell the person to sign in themselves:
    - Run `/mcp`, choose `plugin:neotask:neotask` and choose **Authenticate**.
    - Neotask's sign-in opens in the browser. They sign in as themselves, choose the Neotask account Claude works in and the access to give (view only, or view and make changes), then return here.
-   - Never ask for a password, a sign-in code or a token in the conversation. The sign-in happens only in the browser.
+   - Never ask for a password, a sign-in code or any other secret in the conversation. The sign-in happens only in the browser.
    Then call `neotask_capabilities` again.
 3. Call `neotask_companies_list`.
 4. Report in a few lines:

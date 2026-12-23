@@ -1,6 +1,6 @@
 # Neotask for Claude
 
-![Neotask](icon.png)
+![Neotask](.claude-plugin/icon.png)
 
 Run your [Neotask](https://neotask.ai) workspace from Claude. Neotask is where your AI agents work for your companies: they plan, run tasks, build boards and ask you before they do anything that needs your say. With this plugin Claude can check on that work, give your agents new tasks, show what is waiting for your approval and keep watch on what needs you.
 
@@ -16,9 +16,9 @@ Run your [Neotask](https://neotask.ai) workspace from Claude. Neotask is where y
 | `/neotask:approvals [approval id]` | Shows the approvals waiting on you and opens each one in Neotask for you to decide |
 | `/neotask:watch [company]` | Shows what changed and what needs you now; `/loop 10m /neotask:watch` keeps checking |
 
-## Install
+## Add it to Claude Code
 
-In Claude Code: `/plugin marketplace add NeotaskInc/neotask-claude-plugin`, then `/plugin install neotask@neotask`.
+The steps are in Neotask's [MCP documentation](https://neotask.ai/docs/mcp.md), under Claude Code.
 
 ## Sign in
 
